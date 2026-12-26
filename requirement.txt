@@ -1,0 +1,1 @@
+"streamlit","pandas","numpy","scikit-learn","scipy","joblib","matplotlib","seaborn" | Out-File -Encoding ascii requirements.txt
